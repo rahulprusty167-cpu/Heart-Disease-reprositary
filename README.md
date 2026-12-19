@@ -24,6 +24,8 @@ How to Run
  pip install -r requirements.txt
 3)Launch the web app:
   streamlit run app.py
+ OR 
+ click on the link-[https://huggingface.co/spaces/rahulprusty/heart_disease]
 
 
   ---
