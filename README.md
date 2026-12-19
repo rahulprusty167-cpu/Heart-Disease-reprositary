@@ -24,3 +24,15 @@ How to Run
  pip install -r requirements.txt
 3)Launch the web app:
   streamlit run app.py
+
+
+  ---
+title: Heart Disease Prediction
+emoji: ❤️
+colorFrom: red
+colorTo: pink
+sdk: streamlit
+sdk_version: "1.40.0"
+app_file: app.py
+pinned: false
+---
